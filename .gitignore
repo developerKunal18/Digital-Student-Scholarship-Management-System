@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Ignore personal student and scholarship records
+data/*.json
+
+# Ignore generated reports
+exports/*.csv
