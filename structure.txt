@@ -1,0 +1,30 @@
+1. Features
+- Register and manage student records.
+- Create scholarship programs with eligibility criteria.
+- Check student percentage and family income eligibility.
+- Submit scholarship applications.
+- Track application status: Submitted, Under Review, Approved, Rejected, and Disbursed.
+- Record document verification.
+- Approve or reject applications with remarks.
+- Record full or partial scholarship payments.
+- View pending applications and payment history.
+- Generate scholarship reports.
+- Export application records to CSV.
+
+2. Folder structure
+Scholarship_Management/
+│
+├── data/
+│   ├── students.json
+│   ├── scholarships.json
+│   └── applications.json
+│
+├── exports/
+│   └── .gitkeep
+│
+├── storage.py
+├── scholarship_manager.py
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
